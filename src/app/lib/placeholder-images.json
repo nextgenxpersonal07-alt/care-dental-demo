@@ -1,0 +1,53 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-bg",
+      "description": "Bright and modern premium dental clinic surgery room",
+      "imageUrl": "https://picsum.photos/seed/dental-clinic-modern/1920/1080",
+      "imageHint": "dental clinic"
+    },
+    {
+      "id": "about-clinic",
+      "description": "Professional expert dentist in a modern clinic setting",
+      "imageUrl": "https://picsum.photos/seed/dentist-professional-clinic/800/600",
+      "imageHint": "dentist professional"
+    },
+    {
+      "id": "service-implants",
+      "description": "High-tech dental implant procedure visualization",
+      "imageUrl": "https://picsum.photos/seed/dental-implant-procedure/400/300",
+      "imageHint": "dental implant"
+    },
+    {
+      "id": "service-cleaning",
+      "description": "Professional dental hygiene tools and cleaning",
+      "imageUrl": "https://picsum.photos/seed/teeth-cleaning-hygiene/400/300",
+      "imageHint": "teeth cleaning"
+    },
+    {
+      "id": "gallery-1",
+      "description": "State-of-the-art dental laser equipment",
+      "imageUrl": "https://picsum.photos/seed/dental-tech-laser/600/400",
+      "imageHint": "dental technology"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Luxury patient relaxation lounge area",
+      "imageUrl": "https://picsum.photos/seed/dental-lounge-luxury/600/400",
+      "imageHint": "clinic lounge"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Digital 3D dental scanning system",
+      "imageUrl": "https://picsum.photos/seed/dental-3d-scanner/600/400",
+      "imageHint": "dental scan"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Dentist explaining treatment to a happy patient",
+      "imageUrl": "https://picsum.photos/seed/dentist-patient-talk/600/400",
+      "imageHint": "dentist consultation"
+    }
+  ]
+}
